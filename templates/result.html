@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Recommendation Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="hero">
+        <h1>🎓 Career Recommendation Result</h1>
+        <p>Your future journey starts here!</p>
+    </div>
+
+    <div class="result-card">
+
+        <h2>👋 Hello {{ student_name }}!</h2>
+
+        <p>Based on your skills, marks and interests,</p>
+
+        <h2>Your Recommended Career</h2>
+
+        <h1 style="color:#813fc0; font-size:32px;">
+            ✨ {{ recommended_career }}
+        </h1>
+
+    </div>
+
+    <h2>🏆 Top 3 Career Recommendations</h2>
+
+    {% for career, score in top_recommendations %}
+
+    <div class="recommendation">
+
+        <h3>{{ loop.index }}. {{ career }}</h3>
+
+        <p>Recommendation Score: <strong>{{ score }}%</strong></p>
+
+        <div style="background:#eadcf8; height:12px; border-radius:10px; overflow:hidden;">
+
+            <div style="width:{{ score }}%; background:linear-gradient(90deg,#813fc0,#df65b5); height:12px; border-radius:10px;"></div>
+
+        </div>
+
+    </div>
+
+    {% endfor %}
+
+    <a href="/" style="display:block; text-align:center; margin-top:30px;">
+        ← Go Back to Home Page
+    </a>
+
+    <p style="text-align:center; margin-top:30px;">
+        AI Powered Student Career Guidance System
+    </p>
+
+</div>
+
+</body>
+</html>

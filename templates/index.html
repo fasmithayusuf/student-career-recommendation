@@ -1,1 +1,106 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Career Recommendation System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="hero">
+        <h1>🎓 Student Career Recommendation</h1>
+        <p>Discover your future career with AI-powered recommendations.</p>
+    </div>
+
+    <form action="/predict" method="POST">
+
+        <h2>👤 Student Information</h2>
+
+        <label>Student Name</label>
+        <input type="text" name="student_name" required>
+
+        <h2>📚 Education</h2>
+
+        <label>Course / Degree</label>
+        <select name="degree" required>
+            <option value="">Select Degree</option>
+            <option value="B.Com">B.Com</option>
+            <option value="BCA">BCA</option>
+            <option value="B.Des">B.Des</option>
+            <option value="B.Sc">B.Sc</option>
+            <option value="B.Tech/B.E.">B.Tech/B.E.</option>
+            <option value="BA">BA</option>
+            <option value="M.Sc">M.Sc</option>
+            <option value="M.Tech">M.Tech</option>
+            <option value="MA">MA</option>
+            <option value="MBA">MBA</option>
+            <option value="MCA">MCA</option>
+            <option value="MBBS">MBBS</option>
+        </select>
+
+        <h2>💡 Skills Assessment</h2>
+        <p>Enter your skill ratings. No maximum limit.</p>
+
+        <label>Programming</label>
+        <input type="number" name="programming" min="1" step="any" required>
+
+        <label>Mathematics</label>
+        <input type="number" name="math" min="1" step="any" required>
+
+        <label>Communication</label>
+        <input type="number" name="communication" min="1" step="any" required>
+
+        <label>Creativity</label>
+        <input type="number" name="creativity" min="1" step="any" required>
+
+        <label>Biology</label>
+        <input type="number" name="biology" min="1" step="any" required>
+
+        <label>Leadership</label>
+        <input type="number" name="leadership" min="1" step="any" required>
+
+        <label>Problem Solving</label>
+        <input type="number" name="problem_solving" min="1" step="any" required>
+
+        <label>Analytical Skills</label>
+        <input type="number" name="analytical" min="1" step="any" required>
+
+        <label>Technical Hands-on Skills</label>
+        <input type="number" name="technical_hands_on" min="1" step="any" required>
+
+        <h2>🎨 Student Interests</h2>
+        <p>Enter your interest ratings. No maximum limit.</p>
+
+        <label>Practical Work & Technology</label>
+        <input type="number" name="riasec_realistic" min="1" step="any" required>
+
+        <label>Science & Research</label>
+        <input type="number" name="riasec_investigative" min="1" step="any" required>
+
+        <label>Art & Designing</label>
+        <input type="number" name="riasec_artistic" min="1" step="any" required>
+
+        <label>Teaching & Helping People</label>
+        <input type="number" name="riasec_social" min="1" step="any" required>
+
+        <label>Business & Entrepreneurship</label>
+        <input type="number" name="riasec_enterprising" min="1" step="any" required>
+
+        <label>Management & Administration</label>
+        <input type="number" name="riasec_conventional" min="1" step="any" required>
+
+        <button type="submit">✨ Get Career Recommendation</button>
+
+    </form>
+
+    <p style="text-align:center;">AI Powered Career Guidance System</p>
+
+</div>
+
+</body>
+</html>
+
