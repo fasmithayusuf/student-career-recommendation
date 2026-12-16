@@ -1,1 +1,221 @@
 
+/* =================================
+   STUDENT CAREER RECOMMENDATION
+   Purple - Pink - Blue Theme
+================================= */
+
+/* Global Settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #eee7ff, #fce7f3, #e0f2fe);
+    color: #30234a;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(91, 55, 150, 0.15);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 15px 0 25px;
+}
+
+.hero h1 {
+    color: #7138b8;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #665879;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    color: #7138b8;
+    text-align: center;
+}
+
+h2 {
+    color: #813fc0;
+}
+
+/* Form */
+form {
+    width: 100%;
+}
+
+/* Section Headings */
+form h2 {
+    color: #813fc0;
+    background: linear-gradient(90deg, #f1e5ff, #fce8f5);
+    border-left: 5px solid #a45bd4;
+    padding: 14px;
+    border-radius: 10px;
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+/* Paragraph */
+p {
+    color: #665879;
+    line-height: 1.7;
+}
+
+form p {
+    text-align: left;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #49346b;
+}
+
+/* Input Fields */
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9c8f2;
+    border-radius: 10px;
+    background: #faf8ff;
+    font-size: 15px;
+    margin-bottom: 10px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Input Focus */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #914ed1;
+    box-shadow: 0 0 8px rgba(145, 78, 209, 0.2);
+    background: #ffffff;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 17px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #783bc2, #d14caa);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Button Hover */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(120, 59, 194, 0.3);
+}
+
+/* Result Card */
+.result-card {
+    background: linear-gradient(135deg, #f3eaff, #fce7f3);
+    padding: 25px;
+    border-radius: 16px;
+    margin-top: 20px;
+    text-align: center;
+    border: 1px solid #eadcf8;
+}
+
+.result-card h2 {
+    color: #813fc0;
+}
+
+.result-card p {
+    color: #665879;
+}
+
+/* Recommendation Cards */
+.recommendation {
+    background: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border-left: 5px solid #9747c9;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.recommendation:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(120, 59, 194, 0.12);
+}
+
+.recommendation h3 {
+    color: #7138b8;
+}
+
+.recommendation p {
+    color: #665879;
+}
+
+/* Links */
+a {
+    color: #813fc0;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #d14caa;
+}
+
+/* Footer */
+.container > p {
+    color: #8b78a5;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    form h2 {
+        font-size: 18px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+}
